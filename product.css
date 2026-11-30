@@ -1,0 +1,110 @@
+/*                          product pages                     */
+
+.product {
+    display: flex;
+    align-items: center;
+    gap: 6rem;
+    padding: 4rem 9%;
+    margin-top: 8rem;
+    color: var(--main-color);
+    min-height: 70vh;
+}
+
+.product-img {
+    flex: 1 1 40%;
+    text-align: center;
+}
+
+.product-img img {
+    width: 100%;
+    max-width: 40rem;
+    animation: float 4s linear infinite;
+}
+
+.product-info {
+    flex: 1 1 50%;
+}
+
+.product-info h1 {
+    font-size: 5rem;
+    text-transform: uppercase;
+}
+
+.product-info .price {
+    display: block;
+    font-size: 3rem;
+    margin: 1rem 0 2rem;
+}
+
+.product-info p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    text-transform: none;
+}
+
+.product-info .short {
+    font-weight: 500;
+}
+
+.product-info h4 {
+    font-size: 2rem;
+    margin: 2rem 0 1rem;
+}
+
+.ingredients {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.ingredients li {
+    font-size: 1.4rem;
+    padding: 0.6rem 1.4rem;
+    border: var(--border);
+    border-radius: var(--border-radius);
+}
+
+.product-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.product-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 9% 4rem;
+}
+
+.product-nav a {
+    font-size: 1.6rem;
+}
+
+@media (max-width: 768px) {
+    .product {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 2rem;
+        margin-top: 6rem;
+        text-align: center;
+    }
+
+    .product-img img {
+        max-width: 25rem;
+    }
+
+    .product-info h1 {
+        font-size: 3.2rem;
+    }
+
+    .ingredients,
+    .product-actions {
+        justify-content: center;
+    }
+
+    .product-nav {
+        padding: 2rem;
+    }
+}

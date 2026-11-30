@@ -1,0 +1,613 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600&display=swap');
+
+:root {
+    --main-color: #443;
+    --border-radius: 95% 4% 97% 5% / 4% 94% 3% 95%;
+    --border-radius-hover: 4% 95% 6% 95% / 95% 4% 92% 5%;
+    --border: .2rem solid var(--main-color);
+    --border-hover: .2rem dashed var(--main-color);
+}
+
+/*                            shared                   */
+
+html {
+    scroll-behavior: smooth;
+    font-size: 62.5%;
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: all .2s linear;
+color: var(--main-color);
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+    color: var(--main-color);
+}
+
+li {
+    list-style: none;
+}
+
+section {
+    padding: 2rem 9%;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0rem);
+    }
+
+    50% {
+        transform: translateY(-7rem);
+    }
+}
+
+@keyframes radiusImg {
+    50% {
+        border-radius: 50%;
+        scale: 0.95;
+    }
+
+    0%,
+    100% {
+        border-radius: var(--border-radius);
+        scale: 1.05;
+    }
+}
+
+.btn {
+    border: var(--border);
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    transition: 0.3s;
+    display: inline-block;
+    font-size: 1.5rem;
+}
+
+.btn:hover {
+    border-radius: var(--border-radius-hover);
+    border: var(--border-hover);
+}
+
+.heading {
+    font-size: 9rem;
+    text-align: center;
+    color: transparent;
+    -webkit-text-stroke: var(--main-color) 0.04rem;
+    position: relative;
+    letter-spacing: 0.3rem;
+    text-transform: uppercase;
+    pointer-events: none;
+    text-align: center;
+}
+
+.heading span {
+    font-size: 3rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    letter-spacing: 2px;
+}
+
+
+
+/*                                  start header                     */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 10%;
+    align-items: center;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+header a {
+    transition: 0.3s;
+    display: block;
+}
+
+nav ul li {
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.logo {
+    font-size: 2rem;
+}
+
+header li a:hover {
+    color: rgb(65, 65, 57);
+    transform: scale(1.1);
+    letter-spacing: 4px;
+}
+
+/*                                  end header                     */
+/*                                  start home                    */
+
+.home {
+    background: url(image/home-bg.jpg) no-repeat center;
+    background-size: cover;
+    padding: 3rem 20rem;
+    padding-top: 10rem;
+    margin-top: 6rem;
+    position: relative;
+}
+.bg-coffe{
+    position: absolute;
+    z-index: 0;
+    left: 2%;
+    height: 14rem;
+}
+.home .content {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    justify-content: space-around;
+}
+
+.home .content-left {
+    max-width: 50%;
+}
+
+.content-right {
+    width: 60%;
+    padding-top: 10rem;
+    text-align: center;
+}
+
+.home-image {
+    height: 40rem;
+    animation: float 4s linear infinite;
+}
+
+.home h3 {
+    font-size: 6rem;
+    text-transform: uppercase;
+}
+
+.image-home-under {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.image-home-under img {
+    height: 8rem;
+    margin: 0 .5rem;
+    cursor: pointer;
+}
+
+.image-home-under img:hover {
+    transform: translateY(-2rem);
+}
+
+/*                                about                       */
+
+.content-flex {
+    display: flex;
+    gap: 5rem;
+    margin-top: 4rem;
+    color: var(--main-color);
+    text-align: start;
+    align-items: center;
+}
+
+#img-about {
+    width: 40%;
+    animation: 3.5s linear infinite radiusImg;
+    flex-shrink: 0;
+}
+
+.content-info {
+    flex: 1;
+}
+
+.content-info h3 {
+    font-size: 3.2rem;
+}
+
+.content-info p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.icons-about {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+
+.icons-about .icon {
+    border: var(--border);
+    border-radius: var(--border-radius);
+    padding: 1rem 4rem;
+    margin-top: 3rem;
+}
+
+.icons-about .icon img {
+    height: 6rem;
+    margin:0 auto;
+    display: block;
+}
+
+.icons-about .icon h4 {
+    font-size: 1.4rem;
+    margin-top: 1rem;
+}
+ /*                          MENU                          */
+.menu{
+    background: url(./image/menu-bg.jpg) no-repeat ;
+    background-size: cover;
+    z-index: 1;
+}
+ .menu .cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    column-gap: 7rem;
+    row-gap: 4rem;
+    margin-top: 3rem;
+}
+ .menu .cards .card{
+    border-radius: var(--border-radius);
+    border: var(--border);
+    padding: 4rem 4rem;
+    position: relative;
+ }
+ .menu .cards .card:hover{
+    border-radius: var(--border-radius-hover);
+    border: var(--border-hover);
+ }
+ .menu .cards .card img{
+    display: block;
+    position: absolute;
+    left: -0.5rem;
+    top: 50%;
+    transform: translate(-50% ,-50%);
+    height: 8rem;
+ }
+ .menu .cards .card h3{
+    font-size: 2rem;
+ }
+.menu .cards .card p{
+    font-size: 1.4rem;
+    margin: 2rem 0;
+ }
+.menu .cards span{
+    font-size: 3rem;
+    color: #f0a248;
+}
+/*                          review                     */
+
+.review-slider {
+    padding: 4rem 1rem 5rem;
+}
+
+.review .box {
+    position: relative;
+    height: auto;
+    padding: 3rem 2rem;
+    text-align: center;
+    color: var(--main-color);
+    border: var(--border);
+    border-radius: var(--border-radius);
+}
+
+.review .box .fa-quote-left,
+.review .box .fa-quote-right {
+    position: absolute;
+    font-size: 3rem;
+    opacity: 0.25;
+}
+
+.review .box .fa-quote-left {
+    top: 1.5rem;
+    left: 2rem;
+}
+
+.review .box .fa-quote-right {
+    bottom: 1.5rem;
+    right: 2rem;
+}
+
+.review .box img {
+    width: 9rem;
+    height: 9rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.review .box .stars {
+    margin: 1rem 0;
+}
+
+.review .box .stars i {
+    font-size: 1.6rem;
+    color: #e0a526;
+}
+
+.review .box p {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    text-transform: none;
+    margin: 1rem 0 2rem;
+}
+
+.review .box h3 {
+    font-size: 2rem;
+}
+
+.review .box span {
+    font-size: 1.4rem;
+    opacity: 0.8;
+}
+
+.swiper-pagination-bullet {
+    background: var(--main-color);
+}
+/*                            book                        */
+
+.book {
+    background: url(./image/book-bg.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.book form {
+    margin: 0 auto 2rem auto;
+    max-width: 60rem;
+    border-radius: var(--border-radius-hover);
+    padding: 3rem;
+    border: var(--border);
+}
+
+.book form .box {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border-radius: .5rem;
+    font-size: 1.6rem;
+    background: none;
+    text-transform: none;
+    color: var(--main-color);
+    border: var(--border);
+    margin: .7rem 0;
+}
+
+.book form .box:focus {
+    border: var(--border-hover);
+}
+
+.book form textarea {
+    height: 15rem;
+    resize: none;
+}
+/*                          footer                     */
+
+.footer {
+    padding: 4rem 9% 2rem;
+    background: #fff;
+}
+
+.footer .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+    gap: 3rem;
+}
+
+.footer .box h3 {
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer .box a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.6rem;
+    padding: 1.1rem 0;
+}
+
+.footer .box a i {
+    width: 2rem;
+    text-align: center;
+}
+
+.footer .box a:hover {
+    padding-left: 1rem;
+}
+
+.footer .box a.email {
+    text-transform: none;
+}
+
+.footer .credit {
+    text-align: center;
+    font-size: 1.5rem;
+    line-height: 1.8;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: var(--border);
+}
+
+.footer .credit span {
+    font-weight: 500;
+}
+
+
+/* .menu borger */
+.menu-btn {
+    display: none;
+    font-size: 2.6rem;
+    background: none;
+    cursor: pointer;
+}
+
+/*               Responsive              */
+@media (max-width: 768px) {
+
+        header {
+        padding: 1.2rem 4%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    header > .btn {
+        display: none;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        overflow: hidden;
+        max-height: 0;
+    }
+
+    .navbar.active {
+        max-height: 40rem;
+        border-top: var(--border);
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+    }
+
+    nav ul li a {
+        padding: 1.5rem 0;
+    }
+
+    header li a:hover {
+        letter-spacing: normal;
+        transform: none;
+    }
+
+    .home {
+        padding: 6rem 2rem 0;
+    }
+
+    .home .content {
+        flex-direction: column;
+    }
+
+    .home .content-left {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .home h3 {
+        font-size: 3rem;
+        margin-top: 4rem;
+    }
+
+    .content-right {
+        padding-top: 2rem;
+    }
+
+    .home-image {
+        margin: 3rem auto;
+        height: 25rem;
+    }
+
+    .content-right {
+        flex: 0 0 auto;
+        padding-top: 2rem;
+    }
+
+    .image-home-under img {
+        margin: auto;
+        height: 8rem;
+    }
+
+    .heading {
+        font-size: 4rem;
+        letter-spacing: 0.2rem;
+
+    }
+
+    .heading span {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+
+    .content-flex {
+        flex-direction: column;
+        gap: 3rem;
+        margin-top: 2rem;
+    }
+
+    #img-about {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    .content-info {
+        text-align: center;
+    }
+
+    .content-info h3 {
+        font-size: 2.4rem;
+    }
+
+    .content-info p {
+        font-size: 1.4rem;
+    }
+
+    .icons-about {
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .icons-about .icon {
+        flex: 1 1 10rem;
+        padding: 1rem;
+    }
+
+    .icons-about .icon img {
+        height: 4.5rem;
+    }
+       .review .box p {
+        font-size: 1.4rem;
+    }
+        .footer {
+        text-align: center;
+    }
+
+    .footer .box a {
+        justify-content: center;
+    }
+
+    .footer .box a:hover {
+        padding-left: 0;
+    }
+}
